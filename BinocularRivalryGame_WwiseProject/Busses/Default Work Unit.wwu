@@ -9,6 +9,41 @@
 							<ObjectRef Name="System" ID="{D9FE019A-CE14-4FC3-B671-16478E5FAD79}" WorkUnitID="{90118E91-4B68-4F3B-A5EC-9E3C9E2F9D78}"/>
 						</Reference>
 					</ReferenceList>
+					<ObjectLists>
+						<ObjectList Name="RTPC">
+							<RTPC Name="" ID="{CA08FAB6-A036-4417-836B-13D40B3356C9}" ShortID="68650181">
+								<PropertyList>
+									<Property Name="PropertyName" Type="string" Value="Lowpass"/>
+								</PropertyList>
+								<ReferenceList>
+									<Reference Name="ControlInput">
+										<ObjectRef Name="Alieneye_state" ID="{AEA87D9F-A21F-48FF-8107-A5A53BE1FC63}" WorkUnitID="{21F75FB1-555F-450D-8EFD-0DD94DEDCAAA}"/>
+									</Reference>
+									<Reference Name="Curve">
+										<Custom>
+											<Curve Name="" ID="{497BE7C1-549F-4525-967B-0214A3FE52EB}">
+												<PropertyList>
+													<Property Name="Flags" Type="int32" Value="65537"/>
+												</PropertyList>
+												<PointList>
+													<Point>
+														<XPos>0</XPos>
+														<YPos>0</YPos>
+														<Flags>5</Flags>
+													</Point>
+													<Point>
+														<XPos>1</XPos>
+														<YPos>65</YPos>
+														<Flags>37</Flags>
+													</Point>
+												</PointList>
+											</Curve>
+										</Custom>
+									</Reference>
+								</ReferenceList>
+							</RTPC>
+						</ObjectList>
+					</ObjectLists>
 				</Bus>
 			</ChildrenList>
 		</WorkUnit>

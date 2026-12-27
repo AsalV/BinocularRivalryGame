@@ -20,12 +20,12 @@
 									<PropertyList>
 										<Property Name="IsFolder" Type="bool" Value="True"/>
 									</PropertyList>
-									<ReferenceList/>
 									<ChildrenList>
 										<Transition Name="Transition" ID="{FD563157-27EE-4E0E-801B-9A88CAAB660E}">
 											<PropertyList>
 												<Property Name="EnableDestinationFadeIn" Type="bool" Value="True"/>
 												<Property Name="EnableSourceFadeOut" Type="bool" Value="True"/>
+												<Property Name="EnableTransitionFadeIn" Type="bool" Value="True"/>
 												<Property Name="ExitSourceAt" Type="int16" Value="2"/>
 											</PropertyList>
 											<ReferenceList>
@@ -52,6 +52,20 @@
 														</Fade>
 													</Custom>
 												</Reference>
+												<Reference Name="TransitionFadeIn">
+													<Custom>
+														<Fade Name="Transition Fade-in" ID="{1A5A2FA9-7242-4222-B549-45406A0B4048}">
+															<PropertyList>
+																<Property Name="FadeCurve" Type="int16" Value="6"/>
+																<Property Name="FadeOffset" Type="Real64" Value="-0.5"/>
+																<Property Name="FadeTime" Type="Real64" Value="0.5"/>
+															</PropertyList>
+														</Fade>
+													</Custom>
+												</Reference>
+												<Reference Name="TransitionObject">
+													<ObjectRef Name="cymbol_transition" ID="{0D2564FF-3662-4344-8F3C-5E9BD7A56298}" WorkUnitID="{1DA65AAA-C660-4216-8FDD-832F40419867}"/>
+												</Reference>
 											</ReferenceList>
 										</Transition>
 									</ChildrenList>
@@ -61,6 +75,13 @@
 					</ReferenceList>
 					<ChildrenList>
 						<MusicPlaylistContainer Name="exploreplaylist" ID="{89D05FD6-7CF2-4041-990E-9D136B3B00AA}" ShortID="896692542">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>5</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83C0458E-C9C4-4EC7-BB7F-454ACB750F06}"/>
@@ -95,7 +116,6 @@
 											<PropertyList>
 												<Property Name="IsFolder" Type="bool" Value="True"/>
 											</PropertyList>
-											<ReferenceList/>
 											<ChildrenList>
 												<Transition Name="Transition" ID="{37FC3863-E8EF-4CE4-85DC-1BD604B58A76}"/>
 											</ChildrenList>
@@ -128,7 +148,6 @@
 															<PropertyList>
 																<Property Name="IsFolder" Type="bool" Value="True"/>
 															</PropertyList>
-															<ReferenceList/>
 														</Transition>
 													</Custom>
 												</Reference>
@@ -177,6 +196,13 @@
 							</ChildrenList>
 						</MusicPlaylistContainer>
 						<MusicPlaylistContainer Name="tensionplaylist" ID="{4007BE76-EDC4-4914-83B2-9C6B79FE72F7}" ShortID="538109883">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-4</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83C0458E-C9C4-4EC7-BB7F-454ACB750F06}"/>
@@ -211,7 +237,6 @@
 											<PropertyList>
 												<Property Name="IsFolder" Type="bool" Value="True"/>
 											</PropertyList>
-											<ReferenceList/>
 											<ChildrenList>
 												<Transition Name="Transition" ID="{9B816700-0DAB-4F44-A765-79715A357A62}"/>
 											</ChildrenList>
@@ -244,7 +269,6 @@
 															<PropertyList>
 																<Property Name="IsFolder" Type="bool" Value="True"/>
 															</PropertyList>
-															<ReferenceList/>
 														</Transition>
 													</Custom>
 												</Reference>
@@ -293,6 +317,72 @@
 								</Segment>
 							</ChildrenList>
 						</MusicPlaylistContainer>
+						<Segment Name="cymbol_transition" ID="{0D2564FF-3662-4344-8F3C-5E9BD7A56298}" ShortID="690564968">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83C0458E-C9C4-4EC7-BB7F-454ACB750F06}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{D76DEE16-C802-483B-9312-516E3E6D0011}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Track Name="cymbol_trans" ID="{1EC6E6EC-02C3-4930-87AC-5069AADA45B2}" ShortID="866267467">
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{D76DEE16-C802-483B-9312-516E3E6D0011}"/>
+										</Reference>
+										<Reference Name="TransitionRoot">
+											<Custom>
+												<Transition Name="Root" ID="{23C30C00-8274-47E1-951F-FC49E5DC2329}">
+													<PropertyList>
+														<Property Name="IsFolder" Type="bool" Value="True"/>
+													</PropertyList>
+												</Transition>
+											</Custom>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="cymbol_transition" ID="{4E7D2382-FEF5-4C4C-B9D8-8A2A3E65C3E6}">
+											<Language>SFX</Language>
+											<AudioFile>cymbol_transition.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="626363676"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Sequences">
+											<TrackSequence Name="" ID="{26E52760-CDE1-49BD-B027-714168D30546}">
+												<ObjectLists>
+													<ObjectList Name="Clips">
+														<AudioClip Name="cymbol_transition" ID="{802E4DF3-CB57-4C61-97EA-C5965FEBC7C7}">
+															<PropertyList>
+																<Property Name="EndTrimOffset" Type="Real64" Value="2019.22916666667"/>
+																<Property Name="FadeInMode" Type="int16" Value="0"/>
+																<Property Name="FadeOutMode" Type="int16" Value="0"/>
+															</PropertyList>
+															<AudioSourceRef Name="cymbol_transition" ID="{4E7D2382-FEF5-4C4C-B9D8-8A2A3E65C3E6}"/>
+														</AudioClip>
+													</ObjectList>
+												</ObjectLists>
+											</TrackSequence>
+										</ObjectList>
+									</ObjectLists>
+								</Track>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Cues">
+									<Cue Name="Entry Cue" ID="{8AAB9EBD-5CB4-4EC2-9EA3-E7FAE82DE33E}"/>
+									<Cue Name="Exit Cue" ID="{EED560E1-2DB8-420B-94A9-846E6A292BBB}">
+										<PropertyList>
+											<Property Name="CueType" Type="int16" Value="1"/>
+											<Property Name="TimeMs" Type="Real64" Value="2019.23076923077"/>
+										</PropertyList>
+									</Cue>
+								</ObjectList>
+							</ObjectLists>
+						</Segment>
 					</ChildrenList>
 					<ObjectLists>
 						<ObjectList Name="Arguments">
@@ -344,6 +434,186 @@
 						</ObjectList>
 					</ObjectLists>
 				</MusicSwitchContainer>
+				<Folder Name="SFX" ID="{178ED92B-514E-44D8-8312-E3026112DDEA}" ShortID="1032852095">
+					<ChildrenList>
+						<Sound Name="Dooropen" ID="{A1D94270-D961-4C12-8485-26F3105A8145}" ShortID="939761712">
+							<PropertyList>
+								<Property Name="Lowpass" Type="int16">
+									<ValueList>
+										<Value>23</Value>
+									</ValueList>
+								</Property>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-17</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83C0458E-C9C4-4EC7-BB7F-454ACB750F06}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{D76DEE16-C802-483B-9312-516E3E6D0011}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SCIDoor_Door Space Ship Medium 02_PSE_SMPH-PRTL_Slmu6" ID="{E986E63B-8D6B-4B53-890A-A5DC8117A694}">
+									<PropertyList>
+										<Property Name="FadeInDuration" Type="Real64" Value="0.0562"/>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.68846"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimEnd" Type="Real64" Value="1.32606"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>SCIDoor_Door Space Ship Medium 02_PSE_SMPH-PRTL_Slmu6.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="568499280"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SCIDoor_Door Space Ship Medium 02_PSE_SMPH-PRTL_Slmu6" ID="{E986E63B-8D6B-4B53-890A-A5DC8117A694}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="mechanicalsfx" ID="{CD5DD5EE-4341-4D5A-99A3-BFCB826C7DB6}" ShortID="502305724">
+							<PropertyList>
+								<Property Name="Lowpass" Type="int16">
+									<ValueList>
+										<Value>29</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83C0458E-C9C4-4EC7-BB7F-454ACB750F06}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{D76DEE16-C802-483B-9312-516E3E6D0011}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="space-mechanicalsfx" ID="{2CAFA274-7A22-4662-92BD-8C35BB62F672}">
+									<Language>SFX</Language>
+									<AudioFile>space-mechanicalsfx.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="751238716"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="space-mechanicalsfx" ID="{2CAFA274-7A22-4662-92BD-8C35BB62F672}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="VRSFXdoorclose" ID="{D59FB0A4-F16F-4C46-9325-404ABB5EE530}" ShortID="305805275">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-10</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83C0458E-C9C4-4EC7-BB7F-454ACB750F06}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{D76DEE16-C802-483B-9312-516E3E6D0011}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="VRSFXdoorclose" ID="{EF4F14BF-73AE-462B-B15C-74397C800241}">
+									<PropertyList>
+										<Property Name="FadeInDuration" Type="Real64" Value="0.1715"/>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.21251"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="0.25168"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>VRSFXdoorclose.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="834304222"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="VRSFXdoorclose" ID="{EF4F14BF-73AE-462B-B15C-74397C800241}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Swoosh" ID="{9EC7268A-3C54-4400-8555-7A62057DAF53}" ShortID="682081519">
+							<PropertyList>
+								<Property Name="Lowpass" Type="int16">
+									<ValueList>
+										<Value>46</Value>
+									</ValueList>
+								</Property>
+								<Property Name="Pitch" Type="int32">
+									<ValueList>
+										<Value>-80</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83C0458E-C9C4-4EC7-BB7F-454ACB750F06}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{D76DEE16-C802-483B-9312-516E3E6D0011}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="WHSH_Door Open_PSE_BW-BD3HL_k6Y5p" ID="{286CC7DD-6F14-4834-AC9A-B40366589648}">
+									<PropertyList>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>WHSH_Door Open_PSE_BW-BD3HL_k6Y5p.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="76649784"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="WHSH_Door Open_PSE_BW-BD3HL_k6Y5p" ID="{286CC7DD-6F14-4834-AC9A-B40366589648}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Pill Gulp" ID="{EE657149-C527-4502-BCE1-6C2230FE3136}" ShortID="326801022">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>6</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83C0458E-C9C4-4EC7-BB7F-454ACB750F06}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{D76DEE16-C802-483B-9312-516E3E6D0011}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="TOONMisc_Cartoony Swallow Gulp_PSE_GEN_pqhWb" ID="{C7DADBF0-635C-4E08-9E93-1B20A4432760}">
+									<PropertyList>
+										<Property Name="FadeInDuration" Type="Real64" Value="0.04213"/>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.31328"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimEnd" Type="Real64" Value="0.51136"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>TOONMisc_Cartoony Swallow Gulp_PSE_GEN_pqhWb.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="914784192"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="TOONMisc_Cartoony Swallow Gulp_PSE_GEN_pqhWb" ID="{C7DADBF0-635C-4E08-9E93-1B20A4432760}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</Folder>
 			</ChildrenList>
 		</WorkUnit>
 	</Containers>

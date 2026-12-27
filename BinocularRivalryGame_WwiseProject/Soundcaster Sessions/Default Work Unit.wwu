@@ -1,6 +1,41 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{75C58B8F-3EFF-4051-873B-C67A8067224C}" SchemaVersion="139">
 	<SoundcasterSessions>
-		<WorkUnit Name="Default Work Unit" ID="{75C58B8F-3EFF-4051-873B-C67A8067224C}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{75C58B8F-3EFF-4051-873B-C67A8067224C}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundcasterSession Name="New Soundcaster Session" ID="{3A2BCFB3-C381-4C6D-BC66-9857BE965752}">
+					<ModuleList>
+						<Module>
+							<ObjectRef Name="Play_start" ID="{63BFA383-31A0-4D62-9FEB-D0E67AFB3A37}" WorkUnitID="{68C38B26-2F64-435B-A245-C6886F829E92}"/>
+							<Position X="0" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Set_State_tension" ID="{2CFB9348-D6F1-46CD-88ED-C732281CAC35}" WorkUnitID="{68C38B26-2F64-435B-A245-C6886F829E92}"/>
+							<Position X="1" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Set_State_explore" ID="{B486271A-CF21-4544-B10F-275DA4E7C9BB}" WorkUnitID="{68C38B26-2F64-435B-A245-C6886F829E92}"/>
+							<Position X="1" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Swallow_Alieneye_ON" ID="{6E2F38B9-2159-487E-9864-A33101F65230}" WorkUnitID="{68C38B26-2F64-435B-A245-C6886F829E92}"/>
+							<Position X="2" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Alieneye_OFF" ID="{753C1B45-168D-46F4-B4D0-3FEECBE442C2}" WorkUnitID="{68C38B26-2F64-435B-A245-C6886F829E92}"/>
+							<Position X="2" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Door_close" ID="{076DCE89-D7AF-4F41-BFEE-98A78AB4E8EE}" WorkUnitID="{68C38B26-2F64-435B-A245-C6886F829E92}"/>
+							<Position X="3" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Door_open" ID="{D2391FC7-72FE-4D3E-A997-4679CB4C7273}" WorkUnitID="{68C38B26-2F64-435B-A245-C6886F829E92}"/>
+							<Position X="3" Y="1"/>
+						</Module>
+					</ModuleList>
+				</SoundcasterSession>
+			</ChildrenList>
+		</WorkUnit>
 	</SoundcasterSessions>
 </WwiseDocument>

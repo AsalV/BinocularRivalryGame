@@ -6,6 +6,9 @@ State	ID	Name	State Group			Notes
 	748895195	None	location			
 	1571361561	tension	location			
 
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	3419888359	Alieneye_state			\Default Work Unit\Alieneye_state	
+
 Audio Bus	ID	Name			Wwise Object Path	Notes
 	2246998526	Main Audio Bus			\Default Work Unit\Main Audio Bus	
 

@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{A8754C45-8114-499F-8DB9-E2788924E968}",
     "Language": "SFX",
-    "Hash": "{9A7BACBA-7D63-8B27-A62B-666B234827E8}",
+    "Hash": "{85810492-19AF-AC35-B61C-C5C8AE9EC139}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main2",
     "ShortName": "Main2",
     "Path": "Main2.bnk",
@@ -30,9 +30,71 @@
       "Location": "Memory",
       "ShortName": "tension104.4.wav",
       "CachePath": "60/{6098790A-7F30-49D3-D004-12E1A5CBD82D}.wem"
+     },
+     {
+      "Id": "568499280",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SCIDoor_Door Space Ship Medium 02_PSE_SMPH-PRTL_Slmu6.wav",
+      "CachePath": "6C/{6CA8A175-E1E6-3222-DCDF-2B82B8A94550}.wem"
+     },
+     {
+      "Id": "834304222",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "VRSFXdoorclose.wav",
+      "CachePath": "F6/{F6AB5F2B-3EC7-7B38-1AA6-0D99DEC4DCF7}.wem"
+     },
+     {
+      "Id": "914784192",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "TOONMisc_Cartoony Swallow Gulp_PSE_GEN_pqhWb.wav",
+      "CachePath": "7F/{7F2E8A08-256A-45B6-10DC-4F1DE541EC69}.wem"
      }
     ],
     "Events": [
+     {
+      "Id": "3853903863",
+      "Name": "Alieneye_OFF",
+      "ObjectPath": "\\Events\\Default Work Unit\\Alieneye_OFF",
+      "GUID": "{753C1B45-168D-46F4-B4D0-3FEECBE442C2}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "128625444",
+      "Name": "Door_close",
+      "ObjectPath": "\\Events\\Default Work Unit\\Doors\\Door_close",
+      "GUID": "{076DCE89-D7AF-4F41-BFEE-98A78AB4E8EE}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.96565336",
+      "DurationMax": "0.96565336",
+      "MediaRefs": [
+       {
+        "Id": "834304222"
+       }
+      ]
+     },
+     {
+      "Id": "535830432",
+      "Name": "Door_open",
+      "ObjectPath": "\\Events\\Default Work Unit\\Doors\\Door_open",
+      "GUID": "{D2391FC7-72FE-4D3E-A997-4679CB4C7273}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.32606",
+      "DurationMax": "1.32606",
+      "MediaRefs": [
+       {
+        "Id": "568499280"
+       }
+      ]
+     },
      {
       "Id": "2230670290",
       "Name": "Play_start",
@@ -78,6 +140,25 @@
       ]
      },
      {
+      "Id": "4016583417",
+      "Name": "Set_State_explore",
+      "ObjectPath": "\\Events\\Default Work Unit\\Set_State_explore",
+      "GUID": "{B486271A-CF21-4544-B10F-275DA4E7C9BB}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "ActionSetState": [
+       {
+        "GroupId": "1176052424",
+        "Id": "579523862",
+        "Name": "explore",
+        "ObjectPath": "\\States\\Default Work Unit\\location\\explore",
+        "GUID": "{BFD47C4C-FF7C-46F9-8DB4-93E1774735F8}"
+       }
+      ]
+     },
+     {
       "Id": "907935970",
       "Name": "Set_State_tension",
       "ObjectPath": "\\Events\\Default Work Unit\\Set_State_tension",
@@ -93,6 +174,20 @@
         "Name": "tension",
         "ObjectPath": "\\States\\Default Work Unit\\location\\tension",
         "GUID": "{7AA3638D-9738-4159-8A3F-1CE098972EB0}"
+       }
+      ]
+     },
+     {
+      "Id": "1790173943",
+      "Name": "Swallow_Alieneye_ON",
+      "ObjectPath": "\\Events\\Default Work Unit\\Swallow_Alieneye_ON",
+      "GUID": "{6E2F38B9-2159-487E-9864-A33101F65230}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.51136",
+      "DurationMax": "0.51136",
+      "MediaRefs": [
+       {
+        "Id": "914784192"
        }
       ]
      }
@@ -127,6 +222,6 @@
     ]
    }
   ],
-  "FileHash": "{30C5B8FB-293A-B470-11F3-B622A468A41B}"
+  "FileHash": "{3C1649A9-CBE9-0A6C-DC6B-D398771442BD}"
  }
 }

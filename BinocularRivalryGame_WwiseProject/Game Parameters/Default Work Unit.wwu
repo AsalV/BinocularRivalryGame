@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{21F75FB1-555F-450D-8EFD-0DD94DEDCAAA}" SchemaVersion="139">
 	<GameParameters>
-		<WorkUnit Name="Default Work Unit" ID="{21F75FB1-555F-450D-8EFD-0DD94DEDCAAA}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{21F75FB1-555F-450D-8EFD-0DD94DEDCAAA}" PersistMode="Standalone">
+			<ChildrenList>
+				<GameParameter Name="Alieneye_state" ID="{AEA87D9F-A21F-48FF-8107-A5A53BE1FC63}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+						<Property Name="Max" Type="Real64" Value="1"/>
+					</PropertyList>
+				</GameParameter>
+			</ChildrenList>
+		</WorkUnit>
 	</GameParameters>
 </WwiseDocument>

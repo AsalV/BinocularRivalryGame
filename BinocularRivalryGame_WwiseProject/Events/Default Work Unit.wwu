@@ -22,6 +22,16 @@
 								</Reference>
 							</ReferenceList>
 						</Action>
+						<Action Name="" ID="{D13857DF-0AF7-4B67-84DC-D57CAB980513}" ShortID="599881930">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="38"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Alieneye_state" ID="{AEA87D9F-A21F-48FF-8107-A5A53BE1FC63}" WorkUnitID="{21F75FB1-555F-450D-8EFD-0DD94DEDCAAA}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
 					</ChildrenList>
 				</Event>
 				<Event Name="Set_State_tension" ID="{2CFB9348-D6F1-46CD-88ED-C732281CAC35}">
@@ -38,6 +48,82 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="Swallow_Alieneye_ON" ID="{6E2F38B9-2159-487E-9864-A33101F65230}">
+					<ChildrenList>
+						<Action Name="" ID="{354298C0-F00B-4817-B9E2-02619793BFCA}" ShortID="233708085">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="38"/>
+								<Property Name="GameParameterValue" Type="Real64" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Alieneye_state" ID="{AEA87D9F-A21F-48FF-8107-A5A53BE1FC63}" WorkUnitID="{21F75FB1-555F-450D-8EFD-0DD94DEDCAAA}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{FAB13527-011F-4A7E-B1FE-23BD983215A2}" ShortID="39764361">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Pill Gulp" ID="{EE657149-C527-4502-BCE1-6C2230FE3136}" WorkUnitID="{1DA65AAA-C660-4216-8FDD-832F40419867}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Set_State_explore" ID="{B486271A-CF21-4544-B10F-275DA4E7C9BB}">
+					<ChildrenList>
+						<Action Name="" ID="{17A3B373-67C6-44B6-A923-E0095C20CD5C}" ShortID="278703720">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="22"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="explore" ID="{BFD47C4C-FF7C-46F9-8DB4-93E1774735F8}" WorkUnitID="{627132D0-D613-4D7E-9E0B-8DA308CDB547}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Alieneye_OFF" ID="{753C1B45-168D-46F4-B4D0-3FEECBE442C2}">
+					<ChildrenList>
+						<Action Name="" ID="{52C995AB-EEF3-40BE-93B8-2EAD3EB2A62B}" ShortID="183171920">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="38"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Alieneye_state" ID="{AEA87D9F-A21F-48FF-8107-A5A53BE1FC63}" WorkUnitID="{21F75FB1-555F-450D-8EFD-0DD94DEDCAAA}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Folder Name="Doors" ID="{2F16F606-6549-451B-B941-FA75141F66A5}" ShortID="870834378">
+					<ChildrenList>
+						<Event Name="Door_open" ID="{D2391FC7-72FE-4D3E-A997-4679CB4C7273}">
+							<ChildrenList>
+								<Action Name="" ID="{A3F2FD73-3EBD-4347-A013-BC33BED759CE}" ShortID="1061723921">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Dooropen" ID="{A1D94270-D961-4C12-8485-26F3105A8145}" WorkUnitID="{1DA65AAA-C660-4216-8FDD-832F40419867}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Door_close" ID="{076DCE89-D7AF-4F41-BFEE-98A78AB4E8EE}">
+							<ChildrenList>
+								<Action Name="" ID="{B154BC4F-B92E-4F7C-AFF5-F512F72F87B9}" ShortID="531632894">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="VRSFXdoorclose" ID="{D59FB0A4-F16F-4C46-9325-404ABB5EE530}" WorkUnitID="{1DA65AAA-C660-4216-8FDD-832F40419867}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>
