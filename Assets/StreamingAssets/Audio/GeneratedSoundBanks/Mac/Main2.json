@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{A8754C45-8114-499F-8DB9-E2788924E968}",
     "Language": "SFX",
-    "Hash": "{85810492-19AF-AC35-B61C-C5C8AE9EC139}",
+    "Hash": "{6FC57DBA-E130-D8A8-1451-C1FAEB7066CA}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main2",
     "ShortName": "Main2",
     "Path": "Main2.bnk",
@@ -38,6 +38,14 @@
       "Location": "Memory",
       "ShortName": "SCIDoor_Door Space Ship Medium 02_PSE_SMPH-PRTL_Slmu6.wav",
       "CachePath": "6C/{6CA8A175-E1E6-3222-DCDF-2B82B8A94550}.wem"
+     },
+     {
+      "Id": "605450273",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "UIBeep_Data Beep Glassy Single_PSE_BR-C_Xsj6E.wav",
+      "CachePath": "93/{93BA9FF6-63E2-D7CF-5E65-BC25A1D65F8A}.wem"
      },
      {
       "Id": "834304222",
@@ -140,6 +148,20 @@
       ]
      },
      {
+      "Id": "325948097",
+      "Name": "Press_keypad",
+      "ObjectPath": "\\Events\\Default Work Unit\\Press_keypad",
+      "GUID": "{B6326D42-7848-4653-A19A-8BF1FE451FFC}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.18133333",
+      "DurationMax": "0.18133333",
+      "MediaRefs": [
+       {
+        "Id": "605450273"
+       }
+      ]
+     },
+     {
       "Id": "4016583417",
       "Name": "Set_State_explore",
       "ObjectPath": "\\Events\\Default Work Unit\\Set_State_explore",
@@ -222,6 +244,6 @@
     ]
    }
   ],
-  "FileHash": "{3C1649A9-CBE9-0A6C-DC6B-D398771442BD}"
+  "FileHash": "{5C7BB972-EA2F-ED96-EB3D-9C48F25CDB3B}"
  }
 }

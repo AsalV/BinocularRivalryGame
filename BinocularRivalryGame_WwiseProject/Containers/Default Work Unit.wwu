@@ -612,6 +612,28 @@
 								<ActiveSource Name="TOONMisc_Cartoony Swallow Gulp_PSE_GEN_pqhWb" ID="{C7DADBF0-635C-4E08-9E93-1B20A4432760}" Platform="Linked"/>
 							</ActiveSourceList>
 						</Sound>
+						<Sound Name="Keypad beep" ID="{787976A6-7C23-4E03-9F8B-D29C18BA9742}" ShortID="298074980">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83C0458E-C9C4-4EC7-BB7F-454ACB750F06}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{D76DEE16-C802-483B-9312-516E3E6D0011}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="UIBeep_Data Beep Glassy Single_PSE_BR-C_Xsj6E" ID="{97BD7219-B8DB-4123-A116-06AECADE804F}">
+									<Language>SFX</Language>
+									<AudioFile>UIBeep_Data Beep Glassy Single_PSE_BR-C_Xsj6E.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="605450273"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="UIBeep_Data Beep Glassy Single_PSE_BR-C_Xsj6E" ID="{97BD7219-B8DB-4123-A116-06AECADE804F}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
 					</ChildrenList>
 				</Folder>
 			</ChildrenList>

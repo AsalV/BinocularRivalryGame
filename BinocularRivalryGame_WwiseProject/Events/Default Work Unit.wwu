@@ -124,6 +124,17 @@
 						</Event>
 					</ChildrenList>
 				</Folder>
+				<Event Name="Press_keypad" ID="{B6326D42-7848-4653-A19A-8BF1FE451FFC}">
+					<ChildrenList>
+						<Action Name="" ID="{87191EA9-E735-4A87-8C5B-B335E3E019AD}" ShortID="62859437">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Keypad beep" ID="{787976A6-7C23-4E03-9F8B-D29C18BA9742}" WorkUnitID="{1DA65AAA-C660-4216-8FDD-832F40419867}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>
